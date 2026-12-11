@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100 Little Things ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sparkle">✧　♡　✧</div>
+
+  <main class="book-container">
+
+    <section class="cover" id="cover">
+      <div class="cover-decoration">✿　✧　❀</div>
+      <p class="small-title">A little book of memories</p>
+      <h1>100 Little<br>Things</h1>
+      <p class="cover-subtitle">A little world, written by her ♡</p>
+      <div class="cover-flower">🌷</div>
+      <button onclick="openBook()">Open My Diary ♡</button>
+      <p class="cover-bottom">Made of little moments & dreams</p>
+    </section>
+
+    <section class="diary hidden" id="diary">
+
+      <button class="close-book" onclick="closeBook()">✕</button>
+
+      <div class="pages">
+
+        <button class="nav-button previous" onclick="changePage(-1)">‹</button>
+
+        <article class="page left-page" id="leftPage">
+          <div class="illustration" id="illustration">
+            <div class="illustration-sparkles">✧ ♡ ✧</div>
+            <div class="girl">👧🏻</div>
+            <div class="illustration-caption">A little world of her own</div>
+            <div class="flowers">🌷 🌼 🌸</div>
+          </div>
+        </article>
+
+        <article class="page right-page" id="rightPage">
+          <p class="chapter-number" id="chapterNumber">CHAPTER 01</p>
+          <h2 id="chapterTitle">The Girl Behind These Pages</h2>
+          <div class="flower-divider">──── ❀ ────</div>
+          <div class="chapter-content" id="chapterContent"></div>
+          <p class="page-footer">♡ 100 Little Things ♡</p>
+        </article>
+
+        <button class="nav-button next" onclick="changePage(1)">›</button>
+
+      </div>
+
+      <p class="page-count" id="pageCount">01 / 05</p>
+      <p class="bottom-note">Turn the pages of her little world ♡</p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
