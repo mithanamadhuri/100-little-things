@@ -3,7 +3,7 @@ const chapters = [
   {
     title: "The Girl Behind These Pages",
     style: "regular",
-    image: "images/girl1.png",
+    image: "girl1.png",
     caption: "A girl with a thousand little dreams",
     content: [
       "Somewhere between ordinary days and extraordinary dreams…",
@@ -13,7 +13,7 @@ const chapters = [
   {
     title: "The Little Things That Feel Like Magic",
     style: "regular",
-    image: "images/girl2.png",
+    image: "girl2.png",
     caption: "Happiness in little things",
     content: [
       "Little things can instantly make her laugh and feel happy, but her mood can change just as quickly, like the weather.",
@@ -24,7 +24,7 @@ const chapters = [
   {
     title: "Somewhere Between Stars & Dreams",
     style: "regular",
-    image: "images/girl3.png",
+    image: "girl3.png",
     caption: "Dreaming of a bigger world",
     content: [
       "She's an engineering student still struggling with coding, but dreams of pursuing higher studies abroad. With so many family restrictions holding her back from even going out alone, she hopes to one day live independently, explore the world, enjoy life, and experience the freedom she's always wished for."
@@ -33,7 +33,7 @@ const chapters = [
   {
     title: "If You're Reading This, It's Me",
     style: "regular",
-    image: "images/girl4.png",
+    image: "girl4.png",
     caption: "Exactly as she is",
     content: [
       "She's not perfect, and she doesn't have everything figured out yet. She's still learning, growing, making mistakes, and dreaming of things she hasn't experienced.",
@@ -45,7 +45,7 @@ const chapters = [
   {
     title: "An Unwritten Chapter",
     style: "vintage",
-    image: "images/girl5.png",
+    image: "girl5.png",
     caption: "Some stories are better left unnamed",
     content: [
       "Some moments happen unexpectedly, some people become part of our everyday thoughts, and sometimes the smallest things leave the biggest smiles. Funny how a few ordinary days can become something worth remembering.",
